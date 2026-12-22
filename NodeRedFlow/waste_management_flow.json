@@ -1,0 +1,982 @@
+[
+    {
+        "id": "fe82c47771293164",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "917f6866b8c69238",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "localhost",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "f79aded697c43868",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "localhost",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "8fe78d45861cfab6",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false,
+        "allowDebugView": true
+    },
+    {
+        "id": "0ca123e97503a0f5",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#fcfcfd",
+            "primary": "#0d74ce",
+            "bgPage": "#f9f9fb",
+            "groupBg": "#ffffff",
+            "groupOutline": "#d9d9e0"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "58af2ee615203934",
+        "type": "ui-page",
+        "name": "Page 1",
+        "ui": "8fe78d45861cfab6",
+        "path": "/page1",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "0ca123e97503a0f5",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": 0,
+                "cols": 3
+            },
+            {
+                "name": "Tablet",
+                "px": 576,
+                "cols": 6
+            },
+            {
+                "name": "Small Desktop",
+                "px": 768,
+                "cols": 9
+            },
+            {
+                "name": "Desktop",
+                "px": 1024,
+                "cols": 12
+            }
+        ],
+        "tabs": [],
+        "untabbedGroups": "tabs",
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "7d8e632b7aa347df",
+        "type": "ui-group",
+        "name": "Group 1",
+        "page": "58af2ee615203934",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "className": "",
+        "visible": true,
+        "disabled": false,
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "0cc1fd0333100b84",
+        "type": "ui-page",
+        "name": "Bin Monitoring",
+        "ui": "8fe78d45861cfab6",
+        "path": "/page2",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "0ca123e97503a0f5",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "untabbedGroups": "tabs",
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "237d148206ba57e1",
+        "type": "ui-group",
+        "name": "Bin Status",
+        "page": "0cc1fd0333100b84",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "ca19d2675642a83c",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "127.0.0.1",
+        "port": 1883,
+        "clientid": "NodeRED_BIN004_X7",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "d99e6f0ca82eaf09",
+        "type": "mqtt in",
+        "z": "fe82c47771293164",
+        "name": "",
+        "topic": "smartbin/+/alert",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "917f6866b8c69238",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 160,
+        "y": 300,
+        "wires": [
+            [
+                "b008fcca74367180",
+                "0150c2e2ca9f8b68"
+            ]
+        ]
+    },
+    {
+        "id": "b008fcca74367180",
+        "type": "debug",
+        "z": "fe82c47771293164",
+        "name": "debug 1",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 360,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "54fb4b96d8a92574",
+        "type": "e-mail",
+        "z": "fe82c47771293164",
+        "server": "smtp.gmail.com",
+        "port": "465",
+        "authtype": "BASIC",
+        "saslformat": true,
+        "token": "oauth2Response.access_token",
+        "secure": true,
+        "tls": false,
+        "name": "",
+        "dname": "Bin Alert Email",
+        "x": 420,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "0150c2e2ca9f8b68",
+        "type": "function",
+        "z": "fe82c47771293164",
+        "name": "function 1",
+        "func": "let alert = msg.payload;\n\nmsg.to = \"YOUR_GMAIL_ADDRESS@gmail.com\";\nmsg.topic = \"Smart Waste Management - Bin Alert: \" + alert.bin_id;\n\nmsg.payload =\n    \"WARNING: BIN LEVEL HIGH!\\n\\n\" +\n    \"Bin ID: \" + alert.bin_id + \"\\n\" +\n    \"Fill Level: \" + alert.fill_level + \"%\\n\" +\n    \"Message: \" + alert.message + \"\\n\" +\n    \"Timestamp: \" + (alert.timestamp || \"Not available\");\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 320,
+        "wires": [
+            [
+                "54fb4b96d8a92574"
+            ]
+        ]
+    },
+    {
+        "id": "982b932e0fad0663",
+        "type": "mqtt in",
+        "z": "fe82c47771293164",
+        "name": "",
+        "topic": "smartbin/+/data",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "f79aded697c43868",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 160,
+        "y": 500,
+        "wires": [
+            [
+                "d843c88a9e5a0ff6",
+                "1f479c1d234b60cc",
+                "f2e11a95f6bd6c0e",
+                "1fd5a98cdd358935",
+                "bb6a00b4abfcbd98",
+                "a8b1fd9bddb669f7",
+                "82db8184d01fba0f",
+                "9b394ba0fbce9831"
+            ]
+        ]
+    },
+    {
+        "id": "d843c88a9e5a0ff6",
+        "type": "debug",
+        "z": "fe82c47771293164",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 220,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "68c35ccfdd3fdeb3",
+        "type": "ui-gauge",
+        "z": "fe82c47771293164",
+        "name": "BIN_001_Gauge",
+        "group": "7d8e632b7aa347df",
+        "order": 4,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "rounded",
+        "title": "Bin 001 Fill Level",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "Fill Level",
+        "icon": "trash-can",
+        "prefix": "",
+        "suffix": "%",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "50",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "80",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 410,
+        "y": 880,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "1f479c1d234b60cc",
+        "type": "function",
+        "z": "fe82c47771293164",
+        "name": "Extract Bin_001 Fill Level",
+        "func": "let data = msg.payload;\n\n// Only process BIN_001\nif (data.bin_id !== \"BIN_001\") {\n    return null;\n}\n\n// Extract fill percentage\nmsg.payload = Number(data.fill_level);\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 190,
+        "y": 820,
+        "wires": [
+            [
+                "68c35ccfdd3fdeb3",
+                "cdc61a1136cbbe4c"
+            ]
+        ]
+    },
+    {
+        "id": "cdc61a1136cbbe4c",
+        "type": "debug",
+        "z": "fe82c47771293164",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 380,
+        "y": 800,
+        "wires": []
+    },
+    {
+        "id": "d3c989971e9225c6",
+        "type": "ui-gauge",
+        "z": "fe82c47771293164",
+        "name": "BIN_002_Gauge",
+        "group": "7d8e632b7aa347df",
+        "order": 7,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "rounded",
+        "title": "Bin 002 Fill Level",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "Fill Level",
+        "icon": "trash-can",
+        "prefix": "",
+        "suffix": "%",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "50",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "80",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 390,
+        "y": 920,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "3cf0ac9ac4f6d691",
+        "type": "ui-gauge",
+        "z": "fe82c47771293164",
+        "name": "BIN_003_Gauge",
+        "group": "7d8e632b7aa347df",
+        "order": 5,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "rounded",
+        "title": "Bin 003 Fill Level",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "Fill Level",
+        "icon": "trash-can",
+        "prefix": "",
+        "suffix": "%",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "50",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "80",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 430,
+        "y": 980,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f2e11a95f6bd6c0e",
+        "type": "function",
+        "z": "fe82c47771293164",
+        "name": "Extract BIN_002 Fill Level",
+        "func": "let data = msg.payload;\n\nif (data.bin_id !== \"BIN_002\") {\n    return null;\n}\n\nmsg.payload = Number(data.fill_level);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 170,
+        "y": 920,
+        "wires": [
+            [
+                "d3c989971e9225c6"
+            ]
+        ]
+    },
+    {
+        "id": "1fd5a98cdd358935",
+        "type": "function",
+        "z": "fe82c47771293164",
+        "name": "Extract BIN_003 Fill Level",
+        "func": "let data = msg.payload;\n\nif (data.bin_id !== \"BIN_003\") {\n    return null;\n}\n\nmsg.payload = Number(data.fill_level);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 170,
+        "y": 980,
+        "wires": [
+            [
+                "3cf0ac9ac4f6d691"
+            ]
+        ]
+    },
+    {
+        "id": "bb6a00b4abfcbd98",
+        "type": "function",
+        "z": "fe82c47771293164",
+        "name": "BIN_001 Status",
+        "func": "let data = msg.payload;\n\nif (data.bin_id !== \"BIN_001\") return null;\n\nlet level = Number(data.fill_level);\n\nif (level >= 80) {\n    msg.payload = \"CRITICAL\";\n} else if (level >= 60) {\n    msg.payload = \"WARNING\";\n} else if (level >= 40) {\n    msg.payload = \"MODERATE\";\n} else {\n    msg.payload = \"NORMAL\";\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 580,
+        "y": 720,
+        "wires": [
+            [
+                "d691a4352ec8a0ea"
+            ]
+        ]
+    },
+    {
+        "id": "a8b1fd9bddb669f7",
+        "type": "function",
+        "z": "fe82c47771293164",
+        "name": "BIN_002 Status",
+        "func": "let data = msg.payload;\n\nif (data.bin_id !== \"BIN_002\") return null;\n\nlet level = Number(data.fill_level);\n\nif (level >= 80) {\n    msg.payload = \"CRITICAL\";\n} else if (level >= 60) {\n    msg.payload = \"WARNING\";\n} else if (level >= 40) {\n    msg.payload = \"MODERATE\";\n} else {\n    msg.payload = \"NORMAL\";\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 580,
+        "y": 780,
+        "wires": [
+            [
+                "2d575f752a859c83"
+            ]
+        ]
+    },
+    {
+        "id": "82db8184d01fba0f",
+        "type": "function",
+        "z": "fe82c47771293164",
+        "name": "BIN_003 Status",
+        "func": "let data = msg.payload;\n\nif (data.bin_id !== \"BIN_003\") return null;\n\nlet level = Number(data.fill_level);\n\nif (level >= 80) {\n    msg.payload = \"CRITICAL\";\n} else if (level >= 60) {\n    msg.payload = \"WARNING\";\n} else if (level >= 40) {\n    msg.payload = \"MODERATE\";\n} else {\n    msg.payload = \"NORMAL\";\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 600,
+        "y": 840,
+        "wires": [
+            [
+                "08a019feb6b54ceb"
+            ]
+        ]
+    },
+    {
+        "id": "d691a4352ec8a0ea",
+        "type": "ui-text",
+        "z": "fe82c47771293164",
+        "group": "7d8e632b7aa347df",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "BIN_001 Status",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 800,
+        "y": 720,
+        "wires": []
+    },
+    {
+        "id": "2d575f752a859c83",
+        "type": "ui-text",
+        "z": "fe82c47771293164",
+        "group": "7d8e632b7aa347df",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "BIN_002 Status",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 800,
+        "y": 780,
+        "wires": []
+    },
+    {
+        "id": "08a019feb6b54ceb",
+        "type": "ui-text",
+        "z": "fe82c47771293164",
+        "group": "7d8e632b7aa347df",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "BIN_003 Status",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 860,
+        "y": 840,
+        "wires": []
+    },
+    {
+        "id": "f3f62216b89f5167",
+        "type": "worldmap",
+        "z": "fe82c47771293164",
+        "name": "",
+        "lat": "",
+        "lon": "",
+        "zoom": "",
+        "layer": "OSMG",
+        "cluster": "",
+        "maxage": "",
+        "usermenu": "show",
+        "layers": "show",
+        "panit": "false",
+        "panlock": "false",
+        "zoomlock": "false",
+        "hiderightclick": "false",
+        "coords": "none",
+        "showgrid": "false",
+        "showruler": "false",
+        "allowFileDrop": "false",
+        "path": "/worldmap",
+        "overlist": "DR,CO,RA,DN",
+        "maplist": "OSMG,OSMC,EsriC,EsriS,UKOS",
+        "mapname": "",
+        "mapurl": "",
+        "mapopt": "",
+        "mapwms": false,
+        "x": 980,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "9b394ba0fbce9831",
+        "type": "function",
+        "z": "fe82c47771293164",
+        "name": "Prepare Bin Map Data",
+        "func": "\nlet data = msg.payload;\n\nif (typeof data === \"string\") {\n    data = JSON.parse(data);\n}\n\nconst locations = {\n    \"BIN_001\": { lat: 15.4909, lon: 73.8278 },\n    \"BIN_002\": { lat: 15.4960, lon: 73.8500 },\n    \"BIN_003\": { lat: 15.4700, lon: 73.8200 },\n    \"BIN_004\": { lat: 15.4800, lon: 73.8400 }\n};\n\nlet location = locations[data.bin_id];\n\nif (!location) {\n    return null;\n}\n\nmsg.payload = {\n    name: data.bin_id + \" - \" + data.fill_level + \"%\",\n    lat: location.lat,\n    lon: location.lon,\n    layer: \"Smart Bins\",\n    fill: data.fill_level > 80 ? \"red\" :\n          data.fill_level > 60 ? \"orange\" : \"green\"\n};\nmsg.payload.action = \"delete\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 760,
+        "y": 620,
+        "wires": [
+            [
+                "f3f62216b89f5167",
+                "f49cf346b9488709"
+            ]
+        ]
+    },
+    {
+        "id": "f49cf346b9488709",
+        "type": "debug",
+        "z": "fe82c47771293164",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 960,
+        "y": 680,
+        "wires": []
+    },
+    {
+        "id": "6154ba2ac0a96559",
+        "type": "mqtt in",
+        "z": "fe82c47771293164",
+        "name": "",
+        "topic": "smartbin/BIN_004/data",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "f79aded697c43868",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 580,
+        "y": 340,
+        "wires": [
+            [
+                "0becaae6a558fdca",
+                "f70a325bb490a7a9",
+                "feaa7306db3b754e"
+            ]
+        ]
+    },
+    {
+        "id": "0becaae6a558fdca",
+        "type": "debug",
+        "z": "fe82c47771293164",
+        "name": "debug 5",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 880,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "f70a325bb490a7a9",
+        "type": "function",
+        "z": "fe82c47771293164",
+        "name": "Extract BIN_004 Fill Level",
+        "func": "\nlet data = msg.payload;\n\nif (data.bin_id !== \"BIN_004\") {\n    return null;\n}\n\nmsg.payload = Number(data.fill_level);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 870,
+        "y": 360,
+        "wires": [
+            [
+                "e256ea8838bfccb0"
+            ]
+        ]
+    },
+    {
+        "id": "e256ea8838bfccb0",
+        "type": "ui-gauge",
+        "z": "fe82c47771293164",
+        "name": "BIN_004_Gauge",
+        "group": "7d8e632b7aa347df",
+        "order": 6,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "rounded",
+        "title": "Bin 004 Fill Level",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "Fill Level",
+        "icon": "trash-can",
+        "prefix": "",
+        "suffix": "%",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "50",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "80",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 930,
+        "y": 460,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "feaa7306db3b754e",
+        "type": "function",
+        "z": "fe82c47771293164",
+        "name": "BIN_004 High-Level Alert",
+        "func": "let data = msg.payload;\n\nlet alertSent = context.get(\"alertSent\") || false;\n\nif (data.fill_level > 80 && !alertSent) {\n\n    context.set(\"alertSent\", true);\n\n    msg.payload = {\n        bin_id: \"BIN_004\",\n        fill_level: data.fill_level,\n        message: \"Bin has exceeded 80% capacity!\",\n        timestamp: new Date().toLocaleString()\n    };\n\n    return msg;\n}\n\nif (data.fill_level <= 75) {\n    context.set(\"alertSent\", false);\n}\n\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 610,
+        "y": 500,
+        "wires": [
+            [
+                "0150c2e2ca9f8b68"
+            ]
+        ]
+    },
+    {
+        "id": "d7c5d1378c86537f",
+        "type": "ui-template",
+        "z": "fe82c47771293164",
+        "group": "7d8e632b7aa347df",
+        "page": "",
+        "ui": "",
+        "name": "Smart Bin Worldmap",
+        "order": 8,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "<div style=\"width:100%; height:500px; overflow:hidden;\">\n    <iframe\n        src=\"/worldmap\"\n        style=\"width:100%; height:100%; border:none;\"\n        title=\"Smart Waste Management Bin Map\">\n    </iframe>\n</div>",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1100,
+        "y": 540,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6763a2f2db904ce7",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "@flowfuse/node-red-dashboard": "1.40.1",
+            "node-red-node-email": "5.4.0",
+            "node-red-contrib-web-worldmap": "5.9.4"
+        }
+    }
+]
